@@ -12,7 +12,7 @@ Front-end [ging/horizon](https:/github.com/ging/horizon)
 ### Tools installation
 For the instructions on how to install the IdM using the tools scroll down to the next section. This section covers the tools installation.  
 
-Clone the tools in your machine
+Clone the tools in your machine  
 ```
 git clone https://github.com/ging/fi-ware-idm idm && cd idm
 ```
@@ -21,10 +21,8 @@ Create a settings file
 ```
 cp conf/settings.py.example conf/settings.py
 ```
-Install dependencies.
-Please, check the project wikis for specific documentation and dependencies. This section only covers the tools dependencies.
 
-**virtualenvwrapper**  
+Install virtualenvwrapper.  
 Follow the instructions here https://virtualenvwrapper.readthedocs.org/en/latest/index.html
 
 Create a virtualenv and activate it
