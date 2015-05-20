@@ -2,11 +2,11 @@ There is already a deployed instance of the FIWARE IdM available at https://acco
 
 ## Register your user account
 
-In order to start using the FIWARE IdM, [you must first register your own account](https://account.lab.fiware.org/users/sign_up).
+In order to start using the FIWARE IdM, [you must first register your own account](https://account.lab.fiware.org/sign_up).
 
 ## Register your application
 
-The next step is [registering you own application](https://account.lab.fiware.org/site/clients/new). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
+The next step is [registering you own application](https://account.lab.fiware.org/idm/myApplications/create). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
 
 ## OAuth2 Authentication
 
