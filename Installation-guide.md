@@ -33,7 +33,7 @@ pip install -r requirements.txt
 There is a configuration file in /conf/settings.py.example. Check the wiki for the details about each option.
 
 **Usage**  
-_right now only localhost command works, dont use keystonehost or horizonhost_ 
+_right now only localhost command works, dont use keystonehost or horizonhost_  
 To see all available commands use 
 ```
 fab --list
