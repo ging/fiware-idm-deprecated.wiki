@@ -63,7 +63,14 @@ Pragma: no-cache
 }
 ```
 ### Resource Owner Password Credentials Grant
-todo
+```http
+POST /oauth2/token HTTP/1.1
+Host: account.lab.fiware.org
+Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+Content-Type: application/x-www-form-urlencoded
+
+grant_type=password&username=demo&password=123
+```
 
 ## Get user information and roles
 
