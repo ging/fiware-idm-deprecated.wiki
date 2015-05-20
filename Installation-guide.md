@@ -8,6 +8,8 @@ The IdM is made out of two components, the web-based front-end and the restful b
 [ging/horizon](https:/github.com/ging/horizon)
 
 ### Tools installation
+For the instructions on how to install the IdM using the tools scroll down to the next section. This section covers the tools installation.  
+
 Create a settings file
 ```
 cp conf/settings.py.example conf/settings.py
@@ -15,7 +17,7 @@ cp conf/settings.py.example conf/settings.py
 Install dependencies.
 Please, check the project wikis for specific documentation and dependencies. This section only covers the tools dependencies.
 
-#### virtualenvwrapper
+**virtualenvwrapper**
 Follow the instructions here https://virtualenvwrapper.readthedocs.org/en/latest/index.html
 
 Create a virtualenv and activate it
@@ -27,10 +29,10 @@ Install python dependencies
 pip install -r requirements.txt
 ```
 
-### Configuration
+**Configuration**
 There is a configuration file in /conf/settings.py.example. Check the wiki for the details about each option.
 
-### Usage
+**Usage**
 **right now only localhost command works, dont use keystonehost or horizonhost**  
 To see all available commands use 
 ```
@@ -56,4 +58,4 @@ Use the -p option to prevent Fabric from asking you for your password on every c
 Sets env.password to the given string; it will then be used as the default password when making SSH connections or calling the sudo program.
 ```
 
-## Steps to install the IdM using the tools
+### Steps to install the IdM using the tools
