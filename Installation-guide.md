@@ -22,8 +22,7 @@ Create a settings file
 cp conf/settings.py.example conf/settings.py
 ```
 
-Install virtualenvwrapper.  
-Follow the instructions here https://virtualenvwrapper.readthedocs.org/en/latest/index.html
+Install virtualenvwrapper. Follow the instructions here https://virtualenvwrapper.readthedocs.org/en/latest/index.html
 
 Create a virtualenv and activate it
 ```
