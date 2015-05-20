@@ -66,3 +66,7 @@ Sets env.password to the given string; it will then be used as the default passw
 ```
 
 ### Steps to install the IdM using the tools
+*Front-end*  
+```
+fab localhost horizon.install
+```
