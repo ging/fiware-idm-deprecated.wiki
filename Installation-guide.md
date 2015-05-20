@@ -70,3 +70,8 @@ Sets env.password to the given string; it will then be used as the default passw
 ```
 fab localhost horizon.install
 ```
+You can check everything went OK running the development server, but you wont be able to log in until you install the backend.
+```
+fab localhost horizon.dev_server
+```
+*Back-end*  
