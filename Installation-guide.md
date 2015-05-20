@@ -75,3 +75,6 @@ You can check everything went OK running the development server, but you wont be
 fab localhost horizon.dev_server
 ```
 *Back-end*  
+```
+fab localhost keystone.install
+```
