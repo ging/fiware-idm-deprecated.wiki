@@ -45,10 +45,10 @@ For example:
 fab keystonehost keystone.populate
 ```
 
-Some tasks accept arguments that override the defaults from conf/settings.py. It is recommended to use settings.py to configure the tasks but you can use this arguments in a per-task basis if you find you need it.
+Some tasks accept arguments that override the defaults from conf/settings.py. It is recommended to use settings.py to configure the tasks but you can use this arguments in a per-task basis if you find you need it. Other tasks might need explicit arguments like the path to a file. The way to pass arguments to tasks is simple and documented [here](http://docs.fabfile.org/en/1.10/tutorial.html#task-arguments)
 For example: 
 ```
-fab localhost keystone.deploy:dev=True
+fab localhost keystone.task:one_arg='this',another='that'
 ```
 
 Use the -p option to prevent Fabric from asking you for your password on every command when executing tasks on remote hosts:
