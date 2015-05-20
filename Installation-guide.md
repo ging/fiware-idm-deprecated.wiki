@@ -17,7 +17,7 @@ cp conf/settings.py.example conf/settings.py
 Install dependencies.
 Please, check the project wikis for specific documentation and dependencies. This section only covers the tools dependencies.
 
-**virtualenvwrapper**
+**virtualenvwrapper**  
 Follow the instructions here https://virtualenvwrapper.readthedocs.org/en/latest/index.html
 
 Create a virtualenv and activate it
@@ -29,11 +29,11 @@ Install python dependencies
 pip install -r requirements.txt
 ```
 
-**Configuration**
+**Configuration**  
 There is a configuration file in /conf/settings.py.example. Check the wiki for the details about each option.
 
-**Usage**
-**right now only localhost command works, dont use keystonehost or horizonhost**  
+**Usage**  
+_right now only localhost command works, dont use keystonehost or horizonhost_ 
 To see all available commands use 
 ```
 fab --list
