@@ -69,15 +69,12 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
 
 ```
 {
-  schemas: ["urn:scim:schemas:core:2.0:User"],
   id: 1,
-  actorId: 1,
-  nickName: "demo",
   displayName: "Demo user",
   email: "demo@fiware.org",
   roles: [
     {
-      id: 1,
+      id: 15,
       name: "Manager"
     },
     {
@@ -87,9 +84,8 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
   ],
   organizations: [
     {
-       id: 1,
-       actorId: 2,
-       displayName: "Universidad Politecnica de Madrid",
+       id: 12,
+       name: "Universidad Politecnica de Madrid",
        roles: [
          {
            id: 14,
