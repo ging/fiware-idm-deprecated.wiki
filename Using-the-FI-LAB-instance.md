@@ -10,9 +10,11 @@ The next step is [registering you own application](https://account.lab.fiware.or
 
 ## OAuth2 Authentication
 
-The FIWARE IdM complies with the OAuth2 standard described in [RFC 6749](http://tools.ietf.org/html/rfc6749). The common authentication steps are retrieving an access code and exchanging that access code for a real token
+The FIWARE IdM complies with the OAuth2 standard described in [RFC 6749](http://tools.ietf.org/html/rfc6749). Currently we support two grant types, the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1) and the [Resource Owner Password Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.3).
 
-### Get Access Code Request
+### Authorization Code Grant
+
+**Get Access Code Request**  
 
 ```http
 GET /oauth2/authorize?response_type=code&client_id=1&state=xyz
@@ -27,7 +29,7 @@ HTTP/1.1 302 Found
 Location: https://client.example.com/callback_url?code=SplxlOBeZQQYbYS6WxSbIA&state=xyz
 ```
 
-### Get Access Token Request
+**Get Access Token Request** 
 
 ```http
 POST /oauth2/token HTTP/1.1
@@ -60,6 +62,8 @@ Pragma: no-cache
     "refresh_token":"tGzv3JOkF0XG5Qx2TlKWIA",
 }
 ```
+### Resource Owner Password Credentials Grant
+todo
 
 ## Get user information and roles
 
