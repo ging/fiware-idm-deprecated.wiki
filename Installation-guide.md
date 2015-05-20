@@ -34,7 +34,8 @@ pip install -r requirements.txt
 ```
 
 **Configuration**  
-There is a configuration file in /conf/settings.py.example. Check the wiki for the details about each option.
+There is a configuration file template in /conf/settings.py.example. This provides as a good base configuration file that should be enough for a test/development installation. Some options you might have to pay some attention too are:
+* IDM_ROOT
 
 **Usage**  
 _right now only localhost command works, dont use keystonehost or horizonhost_  
