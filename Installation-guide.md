@@ -12,6 +12,11 @@ Front-end [ging/horizon](https:/github.com/ging/horizon)
 ### Tools installation
 For the instructions on how to install the IdM using the tools scroll down to the next section. This section covers the tools installation.  
 
+Clone the tools in your machine
+```
+git clone https://github.com/ging/fi-ware-idm idm && cd idm
+```
+
 Create a settings file
 ```
 cp conf/settings.py.example conf/settings.py
