@@ -77,4 +77,23 @@ fab localhost horizon.dev_server
 *Back-end*  
 ```
 fab localhost keystone.install
+fab localhost keystone.database_create
+fab localhost keystone.dev_server
+```
+You will need to populate the database with some data needed for the IdM to work properly. In another console and keeping the server on run
+```
+fab localhost keystone.populate
+```
+You can now log into the web using the administrative account (by default user idm pass idm). If you want some more data to play around run keystone.test_data. This will create some users and organizations to make it easier to try the IdM. Log in with user0@test.com (default password test).
+```
+fab localhost keystone.test_data
+```
+If at some point you want to clean up, run keystone.database_reset. It will delete the whole database, create it again and populate it.
+```
+fab localhost keystone.database_reset
+```
+Finally, if you want to run the keystone backend in the backgroud you can install it as a service
+
+```
+fab localhost keystone.set_up_as_service
 ```
