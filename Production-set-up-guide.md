@@ -42,7 +42,7 @@ Install apache and mod_wsgi
 ```
 sudo apt-get install apache2 libapache2-mod-wsgi
 ```
-Configure Apache. The details on how to correctly configure Apache or set up HTTPS are beyond te scope this document, check the [Django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/modwsgi/) for a starting point. Make sure that the following elements are present:
+Configure Apache. The details on how to correctly configure Apache or set up HTTPS are beyond te scope this document, check the [Django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/modwsgi/) and [Apache HTTPS documentation](http://httpd.apache.org/docs/2.4/ssl/ssl_howto.html) for a starting point. Make sure that the following elements are present:
 ```
 WSGIPassAuthorization On  
 WSGIScriptAlias / [PATH_TO_HORIZON]/horizon/openstack_dashboard/wsgi/django.wsgi  
