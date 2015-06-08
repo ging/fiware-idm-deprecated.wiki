@@ -69,3 +69,23 @@ ALLOWED_HOSTS = [
 
 ### reCAPTCHA
 You can find how to set up the reCAPTCHA field for user registration in the [front-end wiki](https://github.com/ging/horizon/wiki/Configuration-guide#local_settings-1)
+
+### EMAIL
+The IdM can't send emails by itself, you must set up a SMTP server to send it. This section covers how to set up a mail server using [POSTFIX](http://www.postfix.org/) and connect the front-end to it. Further information can be found in the (Django documentation)[https://docs.djangoproject.com/en/1.8/topics/email/#email-backends]
+
+Install and configure [POSTFIX](http://www.postfix.org/) https://help.ubuntu.com/lts/serverguide/postfix.html
+```
+sudo apt-get install postfix
+```
+Go to the folder where you have installed the front-end and edit local_settings.py
+```
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+```
+This will get the settings from the default SMTP server in your host (it should be POSTFIX after installing it) If you are not running POSTFIX in the same host or want to use a different configuration, make use of the following settings
+```
+# Configure these for your outgoing email host
+# EMAIL_HOST = 'smtp.my-company.com'
+# EMAIL_PORT = 25
+# EMAIL_HOST_USER = 'djangomail'
+# EMAIL_HOST_PASSWORD = 'top-secret!'
+```
