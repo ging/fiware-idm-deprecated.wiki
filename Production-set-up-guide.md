@@ -66,3 +66,6 @@ ALLOWED_HOSTS = [
     'another.domain.es'
 ]
 ```
+
+### reCAPTCHA
+You can find how to set up the reCAPTCHA field for user registration in the [front-end wiki](https://github.com/ging/horizon/wiki/Configuration-guide#local_settings-1)
