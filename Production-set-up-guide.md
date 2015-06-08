@@ -43,6 +43,26 @@ Install apache and mod_wsgi
 sudo apt-get install apache2 libapache2-mod-wsgi
 ```
 Configure Apache. The details on how to correctly configure Apache or set up HTTPS are beyond te scope this document, check the [Django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/modwsgi/) for a starting point. Make sure that the following elements are present:
-`WSGIPassAuthorization On  `
-`WSGIScriptAlias / [PATH_TO_HORIZON]/horizon/openstack_dashboard/wsgi/django.wsgi  `
+```
+WSGIPassAuthorization On  
+WSGIScriptAlias / [PATH_TO_HORIZON]/horizon/openstack_dashboard/wsgi/django.wsgi  
+```
+If you want to serve your static and media files from Apache itself, also make sure to create the Alias
+```
+Alias /media/ /root/horizon/media/
+Alias /static/ /root/horizon/static/
+Alias /assets/ /root/horizon/static/fiware/
+```
 
+Now, go to the folder you have installed Horizon and run
+```
+sudo tools/with_venv.sh python manage.py collectstatic
+```
+Edit the local_settings.py file and set
+```
+DEBUG = True
+ALLOWED_HOSTS = [
+    'your.domain.com',
+    'another.domain.es'
+]
+```
