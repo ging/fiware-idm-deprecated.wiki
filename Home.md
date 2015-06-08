@@ -9,3 +9,5 @@ KeyRock is the UPM FI-WARE Identity Manager GEi (IdM). It offers user accounts, 
 * [[SCIM 2.0 API]]
 
 * [[Installation guide]]
+
+* [[Production set up guide]]
