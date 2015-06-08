@@ -18,9 +18,9 @@ Install MySQL
 sudo apt-get install mysql-server
 ```
 
-Edit keystone/etc/keystone/keystone.conf and change the [sql] section.
+Edit keystone/etc/keystone/keystone.conf and change the [database] section.
 ```
-[sql]  
+[database]  
 # The SQLAlchemy connection string used to connect to the database  
 connection = mysql://keystone:KEYSTONE_DBPASS@controller/keystone  
 ```
