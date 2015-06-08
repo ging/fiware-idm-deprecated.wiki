@@ -1,7 +1,7 @@
 Production Set Up
 =================
 
-This section covers how to set up the IdM for production, covering topics like email sending, reCAPTCHA support or how to serve static and media files. Some topics, for example https, are beyond the scope of this documentation and only some pointers to related documentation are provided as a starting point.
+This section covers how to set up the IdM for production, covering topics like email sending, reCAPTCHA support or how to serve static and media files. Some topics, for example HTTPS, are beyond the scope of this documentation and only some pointers to related documentation are provided as a starting point.
 
 ### MySQL
 
@@ -33,4 +33,16 @@ fab localhost keystone.database_create
 fab localhost keystone.populate
 ```
 
+You can find aditional help for setting up Keystone + MySQL [here](http://docs.openstack.org/havana/install-guide/install/apt/content/keystone-install.html)
+
+### Web Server (Apache + mod_wsgi)
+The web server used by the tools is a development server that should NOT be used for a production setting. There are several servers and configurations to serve a Django (Python) web application but only Apache + mod_wsgi will be covered here. Take a look at the [oficial Django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/) for other options available and further information on this topic.
+
+Install apache and mod_wsgi
+```
+sudo apt-get install apache2 libapache2-mod-wsgi
+```
+Configure Apache. The details on how to correctly configure Apache or set up HTTPS are beyond te scope this document, check the [Django documentation](https://docs.djangoproject.com/en/1.8/howto/deployment/wsgi/modwsgi/) for a starting point. Make sure that the following elements are present:
+`WSGIPassAuthorization On  `
+`WSGIScriptAlias / [PATH_TO_HORIZON]/horizon/openstack_dashboard/wsgi/django.wsgi  `
 
