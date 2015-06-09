@@ -46,3 +46,13 @@ Role - Permission Relationship
 | INDEX         | GET /OS-ROLES/roles/$role_id/permissions                   |
 | UPDATE        | PUT /OS-ROLES/roles/$role_id/permissions/$permission_id    |
 | DELETE        | DELETE /OS-ROLES/roles/$role_id/permissions/$permission_id |
+
+Role - User Relationship
+
+| Methods       | URL                                                        |
+| ------------- |:----------------------------------------------------------:|
+| INDEX         | GET /OS-ROLES/users/role_assignments                   |
+| UPDATE        | PUT /OS-ROLES/users/$user_id/applications/$application_id/roles/$role_id    |
+| DELETE        | DELETE /OS-ROLES/users/$user_id/applications/$application_id/roles/$role_id |
+| UPDATE        | PUT /OS-ROLES/users/$user_id/organizations/$organization_id/applications/$application_id/roles/$role_id    |
+| DELETE        | DELETE /OS-ROLES/users/$user_id/organizations/$organization_id/applications/$application_id/roles/$role_id |
