@@ -38,3 +38,11 @@ Permission CRUD
 | READ          | GET /OS-ROLES/permissions/$permission_id    |
 | UPDATE        | PATCH /OS-ROLES/permissions/$permission_id  |
 | DELETE        | DELETE /OS-ROLES/permissions/$permission_id |
+
+Role - Permission Relationship
+
+| Methods       | URL                                                        |
+| ------------- |:----------------------------------------------------------:|
+| INDEX         | GET /OS-ROLES/roles/$role_id/permissions                   |
+| UPDATE        | PUT /OS-ROLES/roles/$role_id/permissions/$permission_id    |
+| DELETE        | DELETE /OS-ROLES/roles/$role_id/permissions/$permission_id |
