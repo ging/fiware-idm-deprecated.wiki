@@ -7,6 +7,7 @@ In order to manage other entities that only Keyrock offers, you have to use the 
 ## Consumers API
 
 Consumer CRUD
+
 | Methods       | URL                                      |
 | ------------- |:----------------------------------------:|
 | INDEX         | GET /OS-OAUTH2/consumers                 |
