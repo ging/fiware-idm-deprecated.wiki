@@ -9,7 +9,7 @@ In order to manage other entities that only Keyrock offers, you have to use the 
 Consumer CRUD
 
 | Methods       | URL                                      |
-| ------------- |:----------------------------------------:|
+| ------------- | ---------------------------------------- |
 | INDEX         | GET /OS-OAUTH2/consumers                 |
 | CREATE        | POST /OS-OAUTH2/consumers                |
 | READ          | GET /OS-OAUTH2/consumers/$consumer_id    |
