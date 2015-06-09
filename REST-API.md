@@ -19,4 +19,22 @@ Consumer CRUD
 
 ## Roles API
 
-Coming soon... 
+Roles CRUD
+
+| Methods       | URL                             |
+| ------------- |:-------------------------------:|
+| INDEX         | GET /OS-ROLES/roles             |
+| CREATE        | POST /OS-ROLES/roles            |
+| READ          | GET /OS-ROLES/roles/$role_id    |
+| UPDATE        | PATCH /OS-ROLES/roles/$role_id  |
+| DELETE        | DELETE /OS-ROLES/roles/$role_id |
+
+Permission CRUD
+
+| Methods       | URL                                         |
+| ------------- |:-------------------------------------------:|
+| INDEX         | GET /OS-ROLES/permissions                   |
+| CREATE        | POST /OS-ROLES/permissions                  |
+| READ          | GET /OS-ROLES/permissions/$permission_id    |
+| UPDATE        | PATCH /OS-ROLES/permissions/$permission_id  |
+| DELETE        | DELETE /OS-ROLES/permissions/$permission_id |
