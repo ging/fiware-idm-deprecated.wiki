@@ -22,7 +22,7 @@ Edit keystone/etc/keystone/keystone.conf and change the [database] section.
 ```
 [database]  
 # The SQLAlchemy connection string used to connect to the database  
-connection = mysql://keystone:KEYSTONE_DBPASS@controller/keystone  
+connection = mysql://keystone:KEYSTONE_DBPASS@MYSQL_ADDRESS/keystone  
 ```
 
 Use the password that you set previously to log in as root. Create a keystone database user:
@@ -58,6 +58,12 @@ If you want to serve your static and media files from Apache itself, also make s
 Alias /media/ /root/horizon/media/
 Alias /static/ /root/horizon/static/
 Alias /assets/ /root/horizon/static/fiware/
+<Directory [PATH_TO_HORIZON]/horizon/static>
+  Require all granted
+</Directory>
+<Directory [PATH_TO_HORIZON]/horizon/media>
+  Require all granted
+</Directory>
 ```
 
 Now, go to the folder you have installed Horizon and run
