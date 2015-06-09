@@ -56,3 +56,12 @@ Role - User Relationship
 | DELETE        | DELETE /OS-ROLES/users/$user_id/applications/$application_id/roles/$role_id |
 | UPDATE        | PUT /OS-ROLES/users/$user_id/organizations/$organization_id/applications/$application_id/roles/$role_id    |
 | DELETE        | DELETE /OS-ROLES/users/$user_id/organizations/$organization_id/applications/$application_id/roles/$role_id |
+
+Role - Organization Relationship
+
+| Methods       | URL                                                        |
+| ------------- |:----------------------------------------------------------:|
+| INDEX         | GET /OS-ROLES/organizations/role_assignments                   |
+| UPDATE        | PUT /OS-ROLES/organizations/$organization_id/applications/$application_id/roles/$role_id    |
+| DELETE        | DELETE /OS-ROLES/organizations/$organization_id/applications/$application_id/roles/$role_id |
+
