@@ -77,6 +77,7 @@ ALLOWED_HOSTS = [
     'your.domain.com',
     'another.domain.es'
 ]
+SECRET_KEY = 'somethingsecret'
 ```
 
 ### reCAPTCHA
