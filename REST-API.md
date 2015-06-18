@@ -6,6 +6,8 @@ In order to manage other entities that only Keyrock offers, you have to use the 
 
 ## Consumers API (Applications)
 
+Consumers are the Applications registered in Keyrock to consume OAuth2 resources.
+
 Consumer CRUD
 
 | Methods       | URL                                      |
