@@ -14,7 +14,7 @@ GET /v2/Users/
 ``` 
 
 ```
-{"path": "/OS-SCIM/v2/Users", "totalResults": 12, "Resources": [...], "schemas": ["urn:scim:schemas:core:2.0", "urn:scim:schemas:extension:keystone:2.0"]}
+{"totalResults": 12, "Resources": [...], "schemas": ["urn:scim:schemas:core:2.0", "urn:scim:schemas:extension:keystone:2.0"]}
 ```
 
 ## Get info about a user
@@ -68,7 +68,7 @@ GET /v2/Organizations/
 ```
 
 ```
-{"path": "/OS-SCIM/v2/Organizations", "totalResults": 24, "Resources": [...], "schemas": ["urn:scim:schemas:core:2.0", "urn:scim:schemas:extension:keystone:2.0"]}
+{"totalResults": 24, "Resources": [...], "schemas": ["urn:scim:schemas:core:2.0", "urn:scim:schemas:extension:keystone:2.0"]}
 ```
 
 ## Get info about an organization
