@@ -2,9 +2,13 @@
 
 The IDM provides several authentication mechanisms. Any of them is valid to access the SCIM 2.0 API.
 
-The access to the SCIM 2.0 API is only allowed for administrators, access attempts performed by non-admin users will be answered with HTTP 401 (Unauthorized).
+The access to the SCIM 2.0 API (except ServiceProvider calls) is only allowed for administrators, access attempts performed by non-admin users will be answered with HTTP 401 (Unauthorized).
 
 In this case, we will be using version 2.0 of the API, but version 1.1 is compatible. To use version 1.1, replace in the examples below _v2_ with _v1_. In the case of the organizations, only v2 is available.
+
+The endpoint of SCIM API in FIWARE Lab environment is: 
+
+http://cloud.lab.fiware.org:4730/v3/OS-SCIM
 
 # Users SCIM API
 ## List users 
