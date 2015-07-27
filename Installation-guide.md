@@ -10,7 +10,10 @@ Back-end [ging/keystone](https://github.com/ging/keystone)
 Front-end [ging/horizon](https://github.com/ging/horizon)  
 
 ### Tools installation
-For the instructions on how to install the IdM using the tools scroll down to the next section. This section covers the tools installation.  
+For the instructions on how to install the IdM using the tools scroll down to the next section. This section covers the tools installation.
+
+Install python and python-dev
+`sudo apt-get install python-dev `
 
 Clone the tools in your machine  
 ```
