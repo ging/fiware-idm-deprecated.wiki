@@ -69,6 +69,7 @@ Alias /assets/ /root/horizon/static/fiware/
 Now, go to the folder you have installed Horizon and run
 ```
 sudo tools/with_venv.sh python manage.py collectstatic
+sudo tools/with_venv.sh python manage.py compress --force
 ```
 Edit the local_settings.py file and set
 ```
