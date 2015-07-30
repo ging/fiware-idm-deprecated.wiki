@@ -74,7 +74,7 @@ sudo tools/with_venv.sh python manage.py compress --force
 ```
 Edit the local_settings.py file and set
 ```
-DEBUG = True
+DEBUG = False
 ALLOWED_HOSTS = [
     'your.domain.com',
     'another.domain.es'
