@@ -43,60 +43,52 @@ There is a configuration file template in /conf/settings.py.example. This provid
 * KEYSTONE_ADMIN_PORT and KEYSTONE_PUBLIC_PORT: if you need to use different ports for the keystone back-end
 
 **Usage**  
-_right now only localhost command works, dont use keystonehost or horizonhost_  
 To see all available commands use 
 ```
 fab --list
 ```
 
-With the virtualenv activated (use [workon](https://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html?highlight=workon)) you can run the commands using fab task1 task2. The first task must always be one to set the target host (localhost for example). The second task can be any of the other tasks. 
+With the virtualenv activated (use [workon](https://virtualenvwrapper.readthedocs.org/en/latest/command_ref.html?highlight=workon)) you can run the commands using fab task_name.
 For example: 
 ```
-fab keystonehost keystone.populate
+fab keystone.populate
 ```
 
 Some tasks accept arguments that override the defaults from conf/settings.py. It is recommended to use settings.py to configure the tasks but you can use this arguments in a per-task basis if you find you need it. Other tasks might need explicit arguments like the path to a file. The way to pass arguments to tasks is simple and documented [here](http://docs.fabfile.org/en/1.10/tutorial.html#task-arguments)
 For example: 
 ```
-fab localhost keystone.task:one_arg='this',another='that'
-```
-
-Use the -p option to prevent Fabric from asking you for your password on every command when executing tasks on remote hosts:
-```
--p PASSWORD, --password=PASSWORD
-
-Sets env.password to the given string; it will then be used as the default password when making SSH connections or calling the sudo program.
+fab keystone.task:one_arg='this',another='that'
 ```
 
 ### Steps to install the IdM using the tools
 *Front-end*  
 ```
-fab localhost horizon.install
+fab horizon.install
 ```
 You can check everything went OK running the development server, but you wont be able to log in until you install the backend.
 ```
-fab localhost horizon.dev_server
+fab horizon.dev_server
 ```
 *Back-end*  
 ```
-fab localhost keystone.install
-fab localhost keystone.database_create
-fab localhost keystone.dev_server
+fab keystone.install
+fab keystone.database_create
+fab keystone.dev_server
 ```
 You will need to populate the database with some data needed for the IdM to work properly. In another console and keeping the server on run
 ```
-fab localhost keystone.populate
+fab keystone.populate
 ```
 You can now log into the web using the administrative account (by default user idm pass idm). If you want some more data to play around run keystone.test_data. This will create some users and organizations to make it easier to try the IdM. Log in with user0@test.com (default password test).
 ```
-fab localhost keystone.test_data
+fab keystone.test_data
 ```
 If at some point you want to clean up, run keystone.database_reset. It will delete the whole database, create it again and populate it.
 ```
-fab localhost keystone.database_reset
+fab keystone.database_reset
 ```
 Finally, if you want to run the keystone backend in the backgroud you can install it as a service
 
 ```
-fab localhost keystone.set_up_as_service
+fab keystone.set_up_as_service
 ```
