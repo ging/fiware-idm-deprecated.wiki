@@ -144,7 +144,7 @@ GET /v2/ServiceProviderConfigs
 	"trialUsers": 0, 
 	"totalResources": 48
 }, 
-"documentationUrl": "https://github.com/telefonicaid/fiware-keystone-scim/blob/master/README.md", 
+"documentationUrl": "https://test.com/README.md", 
 "patch": {
 	"supported": true
 }, 
