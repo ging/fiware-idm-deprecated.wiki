@@ -1,3 +1,5 @@
+## DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fi-ware-idm/blob/master/README.md)
+
 Installation
 ==============
 
