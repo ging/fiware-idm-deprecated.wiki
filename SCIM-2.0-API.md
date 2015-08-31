@@ -1,4 +1,6 @@
-# Authentication and Authorization
+## DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fi-ware-idm/blob/master/README.md)
+
+## Authentication and Authorization
 
 The IDM provides several authentication mechanisms. Any of them is valid to access the SCIM 2.0 API.
 
@@ -10,7 +12,7 @@ The endpoint of SCIM API in FIWARE Lab environment is:
 
 http://cloud.lab.fiware.org:4730/v3/OS-SCIM
 
-# Users SCIM API
+## Users SCIM API
 ## List users 
 
  ```
@@ -64,7 +66,7 @@ PUT /v2/Users/:actorID
 DELETE /v2/Users/:actorID
 ```
 
-# Organizations SCIM API
+## Organizations SCIM API
 ## List Organizations
 
 ```
