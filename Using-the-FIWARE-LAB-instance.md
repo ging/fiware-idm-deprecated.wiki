@@ -1,18 +1,20 @@
+## DEPRECATED - Important: This wiki documentation is deprecated. Please use the documentation included in the [main README of this project](https://github.com/ging/fi-ware-idm/blob/master/README.md)
+
 There is already a deployed instance of the FIWARE IdM available at https://account.lab.fiware.org/
 
-## Register your user account
+### Register your user account
 
 In order to start using the FIWARE IdM, [you must first register your own account](https://account.lab.fiware.org/sign_up).
 
-## Register your application
+### Register your application
 
 The next step is [registering you own application](https://account.lab.fiware.org/idm/myApplications/create). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
 
-## OAuth2 Authentication
+### OAuth2 Authentication
 
 The FIWARE IdM complies with the OAuth2 standard described in [RFC 6749](http://tools.ietf.org/html/rfc6749). Currently we support two grant types, the [Authorization Code Grant](https://tools.ietf.org/html/rfc6749#section-4.1) and the [Resource Owner Password Credentials Grant](https://tools.ietf.org/html/rfc6749#section-4.3).
 
-### Authorization Code Grant
+#### Authorization Code Grant
 
 **Get Access Code Request**  
 
@@ -62,7 +64,7 @@ Pragma: no-cache
     "refresh_token":"tGzv3JOkF0XG5Qx2TlKWIA",
 }
 ```
-### Resource Owner Password Credentials Grant
+#### Resource Owner Password Credentials Grant
 ```http
 POST /oauth2/token HTTP/1.1
 Host: account.lab.fiware.org
@@ -72,7 +74,7 @@ Content-Type: application/x-www-form-urlencoded
 grant_type=password&username=demo&password=123
 ```
 
-## Get user information and roles
+### Get user information and roles
 
 ```
 GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
